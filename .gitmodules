@@ -1,0 +1,3 @@
+[submodule "falkor"]
+	path = falkor
+	url = git@github.com:DoodlingDev/falkor.git
