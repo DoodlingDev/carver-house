@@ -9,6 +9,9 @@ Falkor::Utils::Require.recursive_from "app"
 $g = Falkor::Game.new(initial_stage: :random_five_with_visualisation)
 
 $g[:tile_size] = 12
+$g[:debug_config] = {
+  show_walls_bitmask_string: true
+}
 
 # Useful console messages
 
