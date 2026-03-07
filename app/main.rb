@@ -6,7 +6,9 @@ require "falkor/falkor"
 Falkor::Utils::Require.recursive_from "app"
 
 # rubocop:disable Style/GlobalVars
-$g = Falkor::Game.new
+$g = Falkor::Game.new(initial_stage: :random_five_with_visualisation)
+
+$g[:tile_size] = 12
 
 # Useful console messages
 
